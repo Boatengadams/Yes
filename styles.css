@@ -1,0 +1,135 @@
+body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    background: #eef2f7;
+    position: relative;
+}
+
+/* BACKGROUND WATERMARK LOGO */
+body::before {
+    content: "";
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    width: 500px;
+    height: 500px;
+    background: url('logo.png') no-repeat center;
+    background-size: contain;
+    opacity: 0.1;
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+    z-index: 9999;
+}
+
+/* HEADER */
+.header {
+    background: #0b2c6b;
+    color: white;
+    padding: 12px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.brand img,
+.flag-img {
+    width: 30px;
+    height: 30px;
+}
+
+.header span {
+    font-size: 12px;
+    opacity: 0.8;
+}
+
+/* MAIN */
+.main {
+    position: relative;
+    z-index: 1;
+    max-width: 850px;
+    margin: 40px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+h2 {
+    margin-top: 0;
+}
+
+p {
+    color: #666;
+}
+
+/* INPUT */
+input {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+small {
+    color: red;
+    display: none;
+}
+
+/* BUTTON */
+button {
+    margin-top: 20px;
+    width: 100%;
+    padding: 12px;
+    background: #0b2c6b;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+button:disabled {
+    background: gray;
+}
+
+/* HIDDEN BACKEND SECTIONS */
+.log {
+    display: none;
+}
+
+/* RESULT - Hidden by default initially shown via JS */
+.result-card {
+    display: none;
+    padding: 20px;
+    border-radius: 8px;
+    margin-top: 20px;
+}
+
+.approved {
+    background: #e6fff2;
+    color: #008a55;
+}
+
+.pending {
+    background: #fff6e6;
+    color: #b38f00;
+}
+
+.invalid {
+    background: #ffe6e6;
+    color: #cc0000;
+}
+
+.footer {
+    text-align: center;
+    font-size: 12px;
+    color: #666;
+    margin: 30px;
+}

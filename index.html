@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>No Fees Stress – Verification Portal</title>
+
+<!-- FAVICON -->
+<link rel="icon" type="image/png" href="logo.png">
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <!-- FIREBASE SDK -->
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-firestore-compat.js"></script>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<div class="header">
+    <div class="brand">
+        <img src="logo.png" alt="logo">
+        <strong>No Fees Stress Portal</strong>
+    </div>
+     <img class="flag-img" src="gh.png" alt="GHANA">
+</div>
+
+<div class="main">
+    <h2>Student Verification System</h2>
+    <p>Enter your credentials to check eligibility status</p>
+
+    <input type="email" id="email" placeholder="name@st.knust.edu.gh">
+    <small id="emailError">Invalid institutional email</small>
+
+    <div style="position:relative;">
+    <input type="password" id="password" placeholder="Password">
+    <span id="togglePwd" onclick="togglePassword()" style="position:absolute;right:12px;top:50%;transform:translateY(-50%);cursor:pointer;color:#666;width:20px;height:20px;">
+        <svg id="eyeIcon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+            <circle cx="12" cy="12" r="3"></circle>
+        </svg>
+    </span>
+</div>
+<small id="capsWarning">Caps Lock is ON</small>
+
+<input type="text" id="ref" placeholder="Student Reference Number">
+    <small id="refError">Invalid reference number</small>
+
+    <button id="btn" onclick="startCheck()">Verify Status</button>
+
+    <div id="result" class="result-card"></div>
+</div>
+
+<div class="footer">
+    © 2026 Student Support System |  Portal
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
